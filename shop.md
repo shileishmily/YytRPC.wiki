@@ -1,1 +1,70 @@
-ddddddddddddd
+商城API
+===================
+
+#### (/goods)
+| Path | Note |
+| ---- | ---- |
+| [/goods/home](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 商城首页|
+| [/goods/detail](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 商品详情|
+| [/goods/marque](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 商品型号规格查询接口|
+| [/goods/rateList](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 商品评价记录|
+| [/goods/classifyQuery](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 商品分类查询|
+
+
+#### (/store)
+| Path | Note |
+| ---- | ---- |
+| [/store/home](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 店铺首页|
+| [/store/allGoods](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 全部宝贝|
+| [/store/newGoods](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 新品上市|
+| [/store/classify](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 店铺分类|
+| [/store/myStoreList](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 收藏的店铺|
+| [/store/cancelMyStore](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 取消收藏的店铺|
+
+
+#### (/order)
+| Path | Note |
+| ---- | ---- |
+| [/order/all](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 全部订单|
+| [/order/waitPay](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 待付款|
+| [/order/waitRate](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 待评价|
+| [/order/waitReceive](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 待收货|
+| [/order/makeOrder](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 下单接口|
+| [/order/payOrder](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 付款接口|
+| [/order/rate](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 评价接口|
+| [/order/confirmReceive](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 确认收货|
+| [/order/expressQuery](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 查看物流|
+
+
+#### (/basket)
+| Path | Note |
+| ---- | ---- |
+| [/basket/list](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 购物车|
+| [/basket/addGoods](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 添加商品到购物车|
+| [/basket/updateGoods](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 修改购物车商品数量|
+| [/basket/deleteGoods](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 从购物车删除商品|
+
+#### (/personal)
+| Path | Note |
+| ---- | ---- |
+| [/personal/home](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 个人中心-首页|
+| [/personal/setting](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 个人信息设置|
+| [/personal/auth](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 实名认证|
+| [/personal/bindPhone](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 绑定手机|
+| [/personal/trace](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 我的足迹|
+
+
+#### (/address)
+| Path | Note |
+| ---- | ---- |
+| [/address/list](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 收货地址|
+| [/address/add](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 添加收货地址|
+| [/address/update](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 修改收货地址|
+| [/address/delete](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 删除收货地址|
+| [/address/setDefault](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 设为默认收货地址|
+
+#### (/collection)
+| Path | Note |
+| ---- | ---- |
+| [/collection/list](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 收藏的宝贝|
+| [/collection/cancel](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 取消收藏的宝贝|
