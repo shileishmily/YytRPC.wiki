@@ -4,7 +4,7 @@
 #### (/goods)
 | Path | Note |
 | ---- | ---- |
-| [/goods/home](https://github.com/shileishmily/YytRPC/wiki/shop-goods#1)    | 商城首页|
+| [/goods/home](https://github.com/shileishmily/YytRPC/wiki/shop-goods#1-%E5%95%86%E5%9F%8E%E9%A6%96%E9%A1%B5%E6%8E%A5%E5%8F%A3)    | 商城首页|
 | [/goods/detail](https://github.com/shileishmily/YytRPC/wiki/shop-goods#2-%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85%E6%8E%A5%E5%8F%A3)    | 商品详情|
 | [/goods/marque](https://github.com/shileishmily/YytRPC/wiki/shop-goods#3)    | 商品型号规格查询接口|
 | [/goods/rateList](https://github.com/shileishmily/YytRPC/wiki/shop-goods#4)    | 商品评价记录|
