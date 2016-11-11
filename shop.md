@@ -58,11 +58,11 @@
 #### (/address)
 | Path | Note |
 | ---- | ---- |
-| [/address/list](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 收货地址|
-| [/address/add](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 添加收货地址|
-| [/address/update](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 修改收货地址|
-| [/address/delete](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 删除收货地址|
-| [/address/setDefault](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 设为默认收货地址|
+| [/address/list](https://github.com/shileishmily/YytRPC/wiki/shop-address#1-%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80)    | 收货地址|
+| [/address/add](https://github.com/shileishmily/YytRPC/wiki/shop-address#2-%E6%B7%BB%E5%8A%A0%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80)    | 添加收货地址|
+| [/address/update](https://github.com/shileishmily/YytRPC/wiki/shop-address#3-%E4%BF%AE%E6%94%B9%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80)    | 修改收货地址|
+| [/address/delete](https://github.com/shileishmily/YytRPC/wiki/shop-address#4-%E5%88%A0%E9%99%A4%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80)    | 删除收货地址|
+| [/address/setDefault](https://github.com/shileishmily/YytRPC/wiki/shop-address#5-%E8%AE%BE%E4%B8%BA%E9%BB%98%E8%AE%A4%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80)    | 设为默认收货地址|
 
 #### (/collection)
 | Path | Note |
