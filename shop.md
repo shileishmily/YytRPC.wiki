@@ -24,16 +24,29 @@
 
 
 #### (/order)
+
+
 | Path | Note |
+
+
 | ---- | ---- |
-| [/order/all](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 全部订单|
-| [/order/waitPay](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 待付款|
-| [/order/waitRate](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 待评价|
-| [/order/waitReceive](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 待收货|
+
+
+| [/order/query](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 查询订单|
+
+
 | [/order/makeOrder](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 下单接口|
+
+
 | [/order/payOrder](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 付款接口|
+
+
 | [/order/rate](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 评价接口|
+
+
 | [/order/confirmReceive](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 确认收货|
+
+
 | [/order/expressQuery](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 查看物流|
 
 
