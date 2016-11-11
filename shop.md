@@ -40,10 +40,10 @@
 #### (/basket)
 | Path | Note |
 | ---- | ---- |
-| [/basket/list](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 购物车|
-| [/basket/addGoods](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 添加商品到购物车|
-| [/basket/updateGoods](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 修改购物车商品数量|
-| [/basket/deleteGoods](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 从购物车删除商品|
+| [/basket/list](https://github.com/shileishmily/YytRPC/wiki/shop-basket#1-%E8%B4%AD%E7%89%A9%E8%BD%A6)    | 购物车|
+| [/basket/addGoods](https://github.com/shileishmily/YytRPC/wiki/shop-basket#2-%E6%B7%BB%E5%8A%A0%E5%95%86%E5%93%81%E5%88%B0%E8%B4%AD%E7%89%A9%E8%BD%A6)    | 添加商品到购物车|
+| [/basket/updateGoods](https://github.com/shileishmily/YytRPC/wiki/shop-basket#3-%E4%BF%AE%E6%94%B9%E8%B4%AD%E7%89%A9%E8%BD%A6%E5%95%86%E5%93%81%E6%95%B0%E9%87%8F)    | 修改购物车商品数量|
+| [/basket/deleteGoods](https://github.com/shileishmily/YytRPC/wiki/shop-basket#4-%E4%BB%8E%E8%B4%AD%E7%89%A9%E8%BD%A6%E5%88%A0%E9%99%A4%E5%95%86%E5%93%81)    | 从购物车删除商品|
 
 #### (/personal)
 | Path | Note |
