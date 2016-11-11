@@ -63,7 +63,7 @@
 | [/address/update](https://github.com/shileishmily/YytRPC/wiki/shop-address#3-%E4%BF%AE%E6%94%B9%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80)    | 修改收货地址|
 | [/address/delete](https://github.com/shileishmily/YytRPC/wiki/shop-address#4-%E5%88%A0%E9%99%A4%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80)    | 删除收货地址|
 | [/address/setDefault](https://github.com/shileishmily/YytRPC/wiki/shop-address#5-%E8%AE%BE%E4%B8%BA%E9%BB%98%E8%AE%A4%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80)    | 设为默认收货地址|
-| [/address/setDefault](https://github.com/shileishmily/YytRPC/wiki/shop-address#6-%E6%9F%A5%E8%AF%A2%E9%BB%98%E8%AE%A4%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80)    | 查询默认收货地址|
+| [/address/getDefaultAddr](https://github.com/shileishmily/YytRPC/wiki/shop-address#6-%E6%9F%A5%E8%AF%A2%E9%BB%98%E8%AE%A4%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80)    | 查询默认收货地址|
 
 #### (/collection)
 | Path | Note |
