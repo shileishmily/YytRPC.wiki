@@ -48,11 +48,11 @@
 #### (/personal)
 | Path | Note |
 | ---- | ---- |
-| [/personal/home](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 个人中心-首页|
-| [/personal/setting](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 个人信息设置|
-| [/personal/auth](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 实名认证|
-| [/personal/bindPhone](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 绑定手机|
-| [/personal/trace](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 我的足迹|
+| [/personal/home](https://github.com/shileishmily/YytRPC/wiki/shop-personal#1-%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83-%E9%A6%96%E9%A1%B5)    | 个人中心-首页|
+| [/personal/setting](https://github.com/shileishmily/YytRPC/wiki/shop-personal#2-%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E8%AE%BE%E7%BD%AE%E9%A1%B5%E9%9D%A2%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)    | 个人信息设置|
+| [/personal/auth](https://github.com/shileishmily/YytRPC/wiki/shop-personal#3-%E5%AE%9E%E5%90%8D%E8%AE%A4%E8%AF%81)    | 实名认证|
+| [/personal/bindPhone](https://github.com/shileishmily/YytRPC/wiki/shop-personal#4-%E7%BB%91%E5%AE%9A%E6%89%8B%E6%9C%BA)    | 绑定手机|
+| [/personal/trace](https://github.com/shileishmily/YytRPC/wiki/shop-personal#5-%E6%88%91%E7%9A%84%E8%B6%B3%E8%BF%B9)    | 我的足迹|
 
 
 #### (/address)
