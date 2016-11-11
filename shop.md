@@ -26,12 +26,12 @@
 #### (/order)
 | Path | Note |
 | ---- | ---- |
-| [/order/query](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 查询订单|
-| [/order/makeOrder](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 下单接口|
-| [/order/payOrder](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 付款接口|
-| [/order/rate](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 评价接口|
-| [/order/confirmReceive](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 确认收货|
-| [/order/expressQuery](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 查看物流|
+| [/order/query](https://github.com/shileishmily/YytRPC/wiki/shop-order#1-%E5%85%A8%E9%83%A8%E8%AE%A2%E5%8D%95)    | 查询订单|
+| [/order/makeOrder](https://github.com/shileishmily/YytRPC/wiki/shop-order#2-%E4%B8%8B%E5%8D%95%E6%8E%A5%E5%8F%A3)    | 下单接口|
+| [/order/payOrder](https://github.com/shileishmily/YytRPC/wiki/shop-order#3-%E4%BB%98%E6%AC%BE%E6%8E%A5%E5%8F%A3)    | 付款接口|
+| [/order/rate](https://github.com/shileishmily/YytRPC/wiki/shop-order#4-%E8%AF%84%E4%BB%B7%E6%8E%A5%E5%8F%A3)    | 评价接口|
+| [/order/confirmReceive](https://github.com/shileishmily/YytRPC/wiki/shop-order#5-%E7%A1%AE%E8%AE%A4%E6%94%B6%E8%B4%A7)    | 确认收货|
+| [/order/expressQuery](https://github.com/shileishmily/YytRPC/wiki/shop-order#6-%E6%9F%A5%E7%9C%8B%E7%89%A9%E6%B5%81)    | 查看物流|
 
 
 #### (/basket)
