@@ -68,5 +68,5 @@
 #### (/collection)
 | Path | Note |
 | ---- | ---- |
-| [/collection/list](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 收藏的宝贝|
-| [/collection/cancel](http://192.168.1.62/doc/pub_wiki/wikis/shop_api_page#)    | 取消收藏的宝贝|
+| [/collection/list](https://github.com/shileishmily/YytRPC/wiki/shop-collect#1-%E6%94%B6%E8%97%8F%E7%9A%84%E5%AE%9D%E8%B4%9D)    | 收藏的宝贝|
+| [/collection/cancel](https://github.com/shileishmily/YytRPC/wiki/shop-collect#2-%E5%8F%96%E6%B6%88%E6%94%B6%E8%97%8F%E7%9A%84%E5%AE%9D%E8%B4%9D)    | 取消收藏的宝贝|
